@@ -2,7 +2,7 @@
 
 ## 開啟方式
 1. 解壓縮 ZIP。
-2. 用 VS Code 開啟 `AI_Future_Parking_Complete` 整個資料夾。
+2. 用 VS Code 開啟 `docs` 整個資料夾。
 3. 安裝 VS Code 擴充功能 **Live Server**。
 4. 在 `index.html` 按右鍵 → **Open with Live Server**。
 5. 第一次執行需要網路，因為 Three.js、Tesseract.js 與字型由 CDN 載入。
